@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System design: нагрузка и стоимость</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="title">System design: нагрузка и стоимость</h1>
+    <nav id="tabs" class="tabs" role="tablist"></nav>
+    <div id="tools" class="tools"></div>
+  </header>
+
+  <main>
+    <div id="tab-calc" class="calc" role="tabpanel" aria-labelledby="tb-calc">
+      <div id="inputs" class="col-in"></div>
+      <div id="results" class="col-out"></div>
+    </div>
+    <div id="tab-templates" role="tabpanel" aria-labelledby="tb-templates" hidden></div>
+    <div id="tab-prices" role="tabpanel" aria-labelledby="tb-prices" hidden></div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFile" accept=".json,application/json" hidden>
+  <noscript>Включите JavaScript: калькулятор считает в браузере, без сети.</noscript>
+
+  <!-- Обычные скрипты, не модули: страница открывается двойным щелчком (file://) без сервера и сети. -->
+  <script src="js/prices.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
